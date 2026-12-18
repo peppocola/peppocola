@@ -27,6 +27,13 @@ I spent my PhD teaching language models to label GitHub issues, which is exactly
 - designing multi-agent workflows that untangle messy business processes
 - still convinced every backlog is one good classifier away from happiness
 
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/hobbies-dark.svg">
+  <img alt="Off the clock: I run and I DJ. Animation: equalizer bars turn into a running elevation profile." src="images/hobbies-light.svg" width="100%">
+</picture>
+
 **on repeat**
 
 [![Recently played on Last.fm](https://lastfm-recently-played.vercel.app/api?user=peppocola&count=5)](https://www.last.fm/user/peppocola)
