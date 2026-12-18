@@ -34,8 +34,13 @@ I spent my PhD teaching language models to label GitHub issues, which is exactly
   <img alt="Off the clock: I run and I DJ. Animation: equalizer bars turn into a running elevation profile." src="images/hobbies-light.svg" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/strava-dark.svg">
+  <img alt="Running this year on Strava: total distance, runs, elevation and weekly kilometres for the last 12 weeks. Updated daily." src="images/strava-light.svg" width="100%">
+</picture>
+
 **on repeat**
 
 [![Recently played on Last.fm](https://lastfm-recently-played.vercel.app/api?user=peppocola&count=5)](https://www.last.fm/user/peppocola)
 
-<sub>the animation is a hand-made SVG; fonts: Bricolage Grotesque and Instrument Sans (SIL Open Font License).</sub>
+<sub>the animations are hand-made SVGs; the running card is rebuilt every morning from Strava by a GitHub Action. fonts: Bricolage Grotesque and Instrument Sans (SIL Open Font License).</sub>
